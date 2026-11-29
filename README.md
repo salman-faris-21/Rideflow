@@ -205,7 +205,7 @@ Embed it using:
 
 ```html
 <p align="center">
-  <img src="docs/images/rideflow-architecture.gif" alt="RideFlow animated architecture" width="100%">
+ <img src="rideflow-architecture.gif" alt="RideFlow animated architecture" width="100%">
 </p>
 ```
 
